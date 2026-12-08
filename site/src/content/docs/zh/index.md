@@ -1,0 +1,10 @@
+---
+title: "tohfat-al-zair"
+description: "此语言尚未翻译。"
+---
+# tohfat-al-zair
+
+> **此语言尚未翻译。**
+>
+> [阅读原文](/ar/)
+
